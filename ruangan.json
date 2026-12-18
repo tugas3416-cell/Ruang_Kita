@@ -1,0 +1,33 @@
+{
+  "ruangan": [
+    {"lantai":1,"kelompok":"C","awal":101,"akhir":117,"jurusan":"Manajemen"},
+
+    {"lantai":2,"kelompok":"A","awal":201,"akhir":220,"jurusan":"Manajemen"},
+    {"lantai":2,"kelompok":"B","awal":201,"akhir":218,"jurusan":"Belum ditandai pada legenda denah"},
+    {"lantai":2,"kelompok":"C","awal":201,"akhir":225,"jurusan":"Akuntansi"},
+
+    {"lantai":3,"kelompok":"A","awal":301,"akhir":311,"jurusan":"Hukum"},
+    {"lantai":3,"kelompok":"B","awal":301,"akhir":317,"jurusan":"Akuntansi"},
+    {"lantai":3,"kelompok":"C","awal":301,"akhir":305,"jurusan":"Manajemen"},
+    {"lantai":3,"kelompok":"C","awal":306,"akhir":326,"jurusan":"Akuntansi"},
+
+    {"lantai":4,"kelompok":"A","awal":401,"akhir":420,"jurusan":"Hukum"},
+    {"lantai":4,"kelompok":"A","awal":421,"akhir":424,"jurusan":"Mesin"},
+    {"lantai":4,"kelompok":"B","awal":401,"akhir":417,"jurusan":"Sistem Informasi"},
+    {"lantai":4,"kelompok":"C","awal":401,"akhir":428,"jurusan":"Elektro"},
+
+    {"lantai":5,"kelompok":"A","awal":501,"akhir":514,"jurusan":"Mesin"},
+    {"lantai":5,"kelompok":"A","awal":515,"akhir":519,"jurusan":"Sistem Informasi"},
+    {"lantai":5,"kelompok":"C","awal":501,"akhir":508,"jurusan":"Sistem Komputer"},
+    {"lantai":5,"kelompok":"C","awal":509,"akhir":528,"jurusan":"Sistem Informasi"},
+
+    {"lantai":6,"kelompok":"A","awal":601,"akhir":607,"jurusan":"Kimia"},
+    {"lantai":6,"kelompok":"A","awal":608,"akhir":616,"jurusan":"Biologi"},
+    {"lantai":6,"kelompok":"A","awal":617,"akhir":622,"jurusan":"Matematika"},
+    {"lantai":6,"kelompok":"A","awal":623,"akhir":625,"jurusan":"Ilmu Pemerintahan"},
+    {"lantai":6,"kelompok":"B","awal":601,"akhir":616,"jurusan":"Ilmu Pemerintahan"},
+    {"lantai":6,"kelompok":"B","awal":617,"akhir":619,"jurusan":"Administrasi"},
+    {"lantai":6,"kelompok":"C","awal":601,"akhir":618,"jurusan":"Sistem Komputer"},
+    {"lantai":6,"kelompok":"C","awal":619,"akhir":630,"jurusan":"Administrasi"}
+  ]
+}

@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RuangKita - Peminjaman Ruang Kelas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#beranda" class="brand">
+    <span class="brand-icon">RK</span>
+    <span>RuangKita<small>Portal Ruang Kelas Kampus</small></span>
+  </a>
+
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#ruangan">Pilih Ruangan</a>
+    <a href="#denah">Denah</a>
+    <a href="#peminjaman">Peminjaman</a>
+    <a href="#riwayat">Riwayat</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="beranda">
+    <div class="hero-text">
+      <span class="eyebrow">LAYANAN FASILITAS KAMPUS</span>
+      <h1>Temukan Ruang Kelas<br><span>Tanpa Ribet.</span></h1>
+      <p>
+        Pilih lantai, ruangan Kelas, dan jurusan.
+        Ajukan peminjaman kelas dengan lebih mudah melalui RuangKita.
+      </p>
+      <a href="#ruangan" class="hero-button">Mulai Pilih Ruangan →</a>
+    </div>
+
+    <div class="hero-illustration">
+      <div class="illustration-card">
+        <span>RUANG KELAS</span>
+        <strong>A B C</strong>
+        <small>Praktis • Mudah • Cepat</small>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="quick-info">
+    <div><strong>6</strong><span>Lantai Gedung</span></div>
+    <div><strong>3</strong><span>Kelompok Ruangan</span></div>
+    <div><strong>Online</strong><span>Pengajuan Peminjaman</span></div>
+  </section>
+
+  
+  <section class="section" id="ruangan">
+    <div class="section-title">
+      <div>
+        <span class="eyebrow">LANGKAH 1</span>
+        <h2>Pilih Ruang Kelas</h2>
+        <p>Pilih lantai dan kelompok untuk melihat nomor ruangan beserta jurusannya.</p>
+      </div>
+    </div>
+
+
+    <div class="floor-buttons">
+      <button class="floor-btn active" data-floor="1">Lantai 1</button>
+      <button class="floor-btn" data-floor="2">Lantai 2</button>
+      <button class="floor-btn" data-floor="3">Lantai 3</button>
+      <button class="floor-btn" data-floor="4">Lantai 4</button>
+      <button class="floor-btn" data-floor="5">Lantai 5</button>
+      <button class="floor-btn" data-floor="6">Lantai 6</button>
+    </div>
+
+    <!-- PILIH KELOMPOK -->
+    <div class="group-buttons">
+      <button class="group-btn" data-group="A">Ruangan A</button>
+      <button class="group-btn" data-group="B">Ruangan B</button>
+      <button class="group-btn active" data-group="C">Ruangan C</button>
+    </div>
+
+    
+    <div class="room-heading">
+      <div>
+        <span class="eyebrow">DAFTAR KELAS</span>
+        <h3 id="roomHeading">Lantai 1 - Kelompok C</h3>
+      </div>
+      <span class="room-total" id="roomTotal">Memuat...</span>
+    </div>
+
+    <div id="roomGrid" class="room-grid">
+      <p class="empty-state">Memuat data ruangan...</p>
+    </div>
+
+   
+    <div class="selected-room" id="selectedRoom">
+      <div>
+        <small>RUANGAN YANG DIPILIH</small>
+        <strong id="selectedName">Belum ada ruangan dipilih</strong>
+        <span id="selectedMajor">Silakan tekan salah satu kartu ruangan.</span>
+      </div>
+      <button id="continueBooking" disabled>Pinjam Ruangan →</button>
+    </div>
+  </section>
+
+  
+  <section class="section map-section" id="denah">
+    <div class="section-title">
+      <div>
+        <span class="eyebrow">PANDUAN LOKASI</span>
+        <h2>Denah Gedung Kampus</h2>
+        <p>Lihat gambaran arah dan posisi ruangan sesuai lantai.</p>
+      </div>
+    </div>
+
+    <div class="map-card">
+      <div class="map-heading">
+        <h3 id="mapTitle">Denah Lantai 1</h3>
+        <span>Denah asli kampus</span>
+      </div>
+
+      <div class="map-image">
+        <img id="mapImage" src="images/Lantai-1.png" alt="Denah lantai 1">
+      </div>
+
+      <p class="map-note">Tekan gambar denah untuk memperbesar.</p>
+    </div>
+  </section>
+
+  <section class="section" id="peminjaman">
+    <div class="section-title">
+      <div>
+        <span class="eyebrow">LANGKAH 2</span>
+        <h2>Formulir Peminjaman</h2>
+        <p>Lengkapi data untuk mengajukan peminjaman ruangan.</p>
+      </div>
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+
+      <div class="chosen-info">
+        <small>RUANGAN YANG DIAJUKAN</small>
+        <strong id="formRoom">Belum memilih ruangan</strong>
+      </div>
+
+      <div class="form-grid">
+
+        <div>
+          <label for="nama">Nama Lengkap *</label>
+          <input id="nama" type="text" required placeholder="Masukkan nama lengkap">
+        </div>
+
+        <div>
+          <label for="nim">NIM / NIP / NIDN *</label>
+          <input id="nim" type="text" required placeholder="Masukkan NIM / NIP / NIDN">
+        </div>
+
+        <div>
+          <label for="email">Email *</label>
+          <input id="email" type="email" required placeholder="nama@email.com">
+        </div>
+
+        <div>
+          <label for="telepon">Nomor Telepon *</label>
+          <input id="telepon" type="tel" pattern="[0-9]{10,15}" required placeholder="08xxxxxxxxxx">
+        </div>
+
+        <div>
+          <label for="tanggal">Tanggal Peminjaman *</label>
+          <input id="tanggal" type="date" required>
+        </div>
+
+        <div>
+          <label for="mulai">Jam Mulai *</label>
+          <input id="mulai" type="time" required>
+        </div>
+
+        <div>
+          <label for="selesai">Jam Selesai *</label>
+          <input id="selesai" type="time" required>
+        </div>
+
+        <div class="full">
+          <label for="keperluan">Keperluan Peminjaman *</label>
+          <textarea id="keperluan" rows="3" required placeholder="Contoh: diskusi kelompok, rapat, kegiatan akademik..."></textarea>
+        </div>
+
+      </div>
+
+      <button class="primary-button" type="submit">Kirim Pengajuan</button>
+      <p id="formMessage" aria-live="polite"></p>
+
+    </form>
+  </section>
+
+
+  <section class="section" id="riwayat">
+    <div class="section-title">
+      <div>
+        <span class="eyebrow">DATA PEMINJAMAN</span>
+        <h2>Riwayat Pengajuan</h2>
+        <p>Pengajuan yang tersimpan pada browser ini.</p>
+      </div>
+
+      <span class="room-total" id="historyCount">0 Pengajuan</span>
+    </div>
+
+    <div id="historyList" class="history-list">
+      <p class="empty-state">Belum ada pengajuan peminjaman.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <strong>RuangKita</strong>
+  <p>Peminjaman Ruang Kelas Kampus Unpam Serang</p>
+  <small>© RuangKita</small>
+</footer>
+
+
+<div class="modal" id="mapModal">
+  <button id="closeModal" type="button">×</button>
+  <img id="largeMap" src="" alt="Denah diperbesar">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
